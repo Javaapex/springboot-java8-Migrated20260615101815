@@ -1,0 +1,67 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "GET /datetime/topic/string/operation returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/datetime/topic/string/operation",
+      "expectedStatus": 200,
+      "status": "failed"
+    },
+    {
+      "name": "GET /datetime/topic/file/operation returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/datetime/topic/file/operation",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /topic/topic/{id} returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/topic/topic/{id}",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /topic/ returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/topic/",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /topic/topic/minimum/length/{minLength} returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/topic/topic/minimum/length/{minLength}",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /topic/topic/sort returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/topic/topic/sort",
+      "expectedStatus": 200,
+      "status": "passed"
+    }
+  ]
+}

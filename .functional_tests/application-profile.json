@@ -1,0 +1,48 @@
+{
+  "applicationType": "SPRING_BOOT_REST_API",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": true,
+    "mvcController": false,
+    "uiFramework": null,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "hello"
+  },
+  "recommendedFunctionalTools": [
+    "REST_ASSURED"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/datetime/topic/string/operation"
+    },
+    {
+      "method": "GET",
+      "path": "/datetime/topic/file/operation"
+    },
+    {
+      "method": "GET",
+      "path": "/topic/topic/{id}"
+    },
+    {
+      "method": "GET",
+      "path": "/topic/"
+    },
+    {
+      "method": "GET",
+      "path": "/topic/topic/minimum/length/{minLength}"
+    },
+    {
+      "method": "GET",
+      "path": "/topic/topic/sort"
+    }
+  ],
+  "uiRoutes": [],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 64959,
+    "baseUrl": "http://localhost:64959"
+  }
+}
